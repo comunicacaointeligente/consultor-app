@@ -1,6 +1,6 @@
 /* Consultor Pedagógico IA · aplicativo instalável · service worker
    VERSAO e trocada pelo build_app.py a cada montagem (apaga o cache antigo). */
-var VERSAO = '905cf6bbd4';
+var VERSAO = '0b1be195eb';
 var CASCA = 'consultor-casca-' + VERSAO;
 var IMAGENS = 'consultor-imagens-v1';
 var TETO_IMAGENS = 150;
